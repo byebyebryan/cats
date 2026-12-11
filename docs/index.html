@@ -62,12 +62,12 @@
         <h2 id="fountain-title">饮水机</h2>
       </div>
 
-      <nav class="fountain-jump" aria-label="饮水机操作">
+      <nav class="task-jump" aria-label="饮水机操作">
         <a href="#top-up">清水箱加水</a>
         <a href="#empty-tank">清理废水箱</a>
       </nav>
 
-      <div class="fountain-tasks">
+      <div class="task-grid">
         <article class="task" id="top-up">
           <h3>给上面的清水箱加水</h3>
           <p class="step-instruction">清水箱加满大约够用一周。</p>
@@ -184,15 +184,166 @@
       <p class="help">如果饮水盘加不上水，把废水箱拉出来，再重新装回去。</p>
     </section>
 
-    <section class="equipment litter" id="litter" aria-labelledby="litter-title">
-      <div class="section-heading"><h2 id="litter-title">猫砂盆</h2></div>
-      <p>看一下猫砂盆，需要清理的话发消息给我们。</p>
+    <section class="equipment" id="litter" aria-labelledby="litter-title">
+      <div class="section-heading">
+        <img class="equipment-photo" src="assets/litter-box.jpg" alt="" width="44" height="44" loading="lazy">
+        <h2 id="litter-title">猫砂盆</h2>
+      </div>
+
+      <nav class="task-jump" aria-label="猫砂盆操作">
+        <a href="#add-litter">加猫砂</a>
+        <a href="#litter-waste">清理集便盒</a>
+        <a href="#litter-resume">误报有猫时</a>
+      </nav>
+
+      <div class="task-grid">
+        <article class="task" id="add-litter">
+          <h3>加猫砂</h3>
+          <p class="step-instruction">猫砂通常每 3–5 天补一次。</p>
+          <ol class="steps">
+            <li>
+              <p class="step-title">猫砂在门口。</p>
+              <figure class="step-media">
+                <img src="assets/litter-doorway.jpg" width="900" height="1200" alt="浴室门口的地上有一箱备用猫砂" loading="lazy">
+              </figure>
+            </li>
+            <li>
+              <p class="step-title">进入维护模式。</p>
+              <figure class="controls-photo">
+                <div class="litter-panel-photo">
+                  <img src="assets/litter-control-panel.jpg" width="1000" height="414" alt="显示屏左侧，上方是菜单键，下方是 OK 键。屏幕显示维护模式图标。" loading="lazy">
+                  <span class="litter-panel-mark litter-panel-menu" aria-hidden="true"><span>菜单键</span></span>
+                  <span class="litter-panel-mark litter-panel-ok" aria-hidden="true"><span>OK 键</span></span>
+                </div>
+              </figure>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-enter-maintenance.jpg" aria-labelledby="litter-enter-maintenance-caption">
+                  <source src="assets/litter-enter-maintenance.mp4" type="video/mp4">
+                  <a href="assets/litter-enter-maintenance.mp4">播放视频</a>
+                </video>
+                <figcaption id="litter-enter-maintenance-caption"><a class="play-clip" href="assets/litter-enter-maintenance.mp4" aria-label="播放视频 — 进入维护模式。">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">等猫咪离开猫砂盆后，按几次菜单键，直到屏幕显示 <b class="litter-mode-inline"><img src="assets/litter-mode-icon.jpg" alt="" loading="lazy">Maintenance Mode</b>，再按 <b>OK</b>。等滚筒停住、开口朝上。</p>
+            </li>
+            <li>
+              <p class="step-title">补猫砂。</p>
+              <figure class="step-media">
+                <div class="litter-fill-photo">
+                  <img src="assets/litter-fill-level.jpg" width="1000" height="808" alt="标注指向照片里现有的猫砂高度，供补砂时参考" loading="lazy">
+                  <span class="litter-fill-mark" aria-hidden="true"><span>大概到这里</span></span>
+                </div>
+              </figure>
+              <p class="step-instruction">加到跟照片里差不多就行，略多略少都可以。加到 <b>MAX</b> 反而多了。</p>
+            </li>
+            <li>
+              <p class="step-title">退出维护模式。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-exit-maintenance.jpg" aria-labelledby="litter-exit-maintenance-caption">
+                  <source src="assets/litter-exit-maintenance.mp4" type="video/mp4">
+                  <a href="assets/litter-exit-maintenance.mp4">播放视频</a>
+                </video>
+                <figcaption id="litter-exit-maintenance-caption"><a class="play-clip" href="assets/litter-exit-maintenance.mp4" aria-label="播放视频 — 退出维护模式。">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">按一下 <b>OK</b>，等滚筒回到正常位置。</p>
+            </li>
+            <li>
+              <p class="step-title">启动自动铺平。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-level.jpg" aria-label="双按 OK 启动自动铺平">
+                  <source src="assets/litter-level.mp4" type="video/mp4">
+                  <a href="assets/litter-level.mp4">播放视频</a>
+                </video>
+                <figcaption><a class="play-clip" href="assets/litter-level.mp4" aria-label="播放自动铺平视频">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">等滚筒回正停稳后，快速按两下 <b>OK</b>。</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="task" id="litter-waste">
+          <h3>清理集便盒</h3>
+          <p class="step-instruction">集便盒大约 7 天会满，满了就换袋。</p>
+          <figure class="controls-photo">
+            <img src="assets/litter-spare-bags.jpg" width="900" height="1200" alt="架子前沿的红箭头指着一卷白色备用垃圾袋" loading="lazy">
+            <figcaption>备用垃圾袋在洗衣机上面的架子上，红箭头指着那卷。</figcaption>
+          </figure>
+          <ol class="steps">
+            <li>
+              <p class="step-title">打开小门，拉出集便盒。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-open-bin.jpg" aria-labelledby="litter-open-bin-caption">
+                  <source src="assets/litter-open-bin.mp4" type="video/mp4">
+                  <a href="assets/litter-open-bin.mp4">播放视频</a>
+                </video>
+                <figcaption id="litter-open-bin-caption"><a class="play-clip" href="assets/litter-open-bin.mp4" aria-label="播放视频 — 打开小门，拉出集便盒。">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">把右侧标着 <b>OPEN</b> 的卡扣往右拨，打开小门。按里面的卡扣，再把盒子拉出来。</p>
+            </li>
+            <li>
+              <p class="step-title">取出旧袋。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-remove-bag.jpg" aria-labelledby="litter-remove-bag-caption">
+                  <source src="assets/litter-remove-bag.mp4" type="video/mp4">
+                  <a href="assets/litter-remove-bag.mp4">播放视频</a>
+                </video>
+                <figcaption id="litter-remove-bag-caption"><a class="play-clip" href="assets/litter-remove-bag.mp4" aria-label="播放视频 — 取出旧袋。">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">拿掉红盖，收紧袋口，再把旧袋提出来。</p>
+            </li>
+            <li>
+              <p class="step-title">套上新袋。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-fit-bag.jpg" aria-labelledby="litter-fit-bag-caption">
+                  <source src="assets/litter-fit-bag.mp4" type="video/mp4">
+                  <a href="assets/litter-fit-bag.mp4">播放视频</a>
+                </video>
+                <figcaption id="litter-fit-bag-caption"><a class="play-clip" href="assets/litter-fit-bag.mp4" aria-label="播放套袋视频">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">把新袋铺平，袋口翻过盒沿，露出盒子后端的黄色标记。</p>
+            </li>
+            <li>
+              <p class="step-title">扣好红盖。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-secure-frame.jpg" aria-label="扣好集便盒红盖">
+                  <source src="assets/litter-secure-frame.mp4" type="video/mp4">
+                  <a href="assets/litter-secure-frame.mp4">播放视频</a>
+                </video>
+                <figcaption><a class="play-clip" href="assets/litter-secure-frame.mp4" aria-label="播放扣红盖视频">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">拉绳要避开卡扣。把红盖对齐，按紧固定住袋口。</p>
+            </li>
+            <li>
+              <p class="step-title">装回集便盒。</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-close-bin.jpg" aria-labelledby="litter-close-bin-caption">
+                  <source src="assets/litter-close-bin.mp4" type="video/mp4">
+                  <a href="assets/litter-close-bin.mp4">播放视频</a>
+                </video>
+                <figcaption id="litter-close-bin-caption"><a class="play-clip" href="assets/litter-close-bin.mp4" aria-label="播放视频 — 装回集便盒。">播放视频</a></figcaption>
+              </figure>
+              <p class="step-instruction">把盒子推回去，扣好小门。</p>
+            </li>
+          </ol>
+        </article>
+      </div>
+
+      <article class="task litter-resume" id="litter-resume">
+        <h3>机器误报有猫，停在一半时</h3>
+        <p class="step-instruction">先确认猫砂盆里和机器周围都没有猫，再快速按两下 <b>OK</b>，让机器继续运行。</p>
+        <figure class="step-media">
+          <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-resume-cycle.jpg" aria-label="确认周围没有猫后，双按 OK 恢复运行">
+            <source src="assets/litter-resume-cycle.mp4" type="video/mp4">
+            <a href="assets/litter-resume-cycle.mp4">播放视频</a>
+          </video>
+          <figcaption><a class="play-clip" href="assets/litter-resume-cycle.mp4" aria-label="播放恢复运行视频">播放视频</a></figcaption>
+        </figure>
+      </article>
     </section>
   </main>
 
   <footer class="shell site-footer">
     <a href="#top">回到顶部 ↑</a>
-    <div><a href="https://manualzz.com/doc/91176799/petkit-eversweet-ultra-owner-s-manual">饮水机手册（英文）</a><a href="https://instructions.petkit.com/App%20Manual/D4sh-2/D4SH-2_User%20Manual_EN_V1.0_20251024_%20.pdf">喂食器手册（英文）</a></div>
+    <div><a href="https://manualzz.com/doc/91176799/petkit-eversweet-ultra-owner-s-manual">饮水机手册（英文）</a><a href="https://instructions.petkit.com/App%20Manual/D4sh-2/D4SH-2_User%20Manual_EN_V1.0_20251024_%20.pdf">喂食器手册（英文）</a><a href="https://instructions.petkit.com/App%20Manual/T5-2/20260202/T5-2_UserManual_EN_V1.1_20260202.pdf">猫砂盆手册（英文）</a></div>
   </footer>
 </body>
 </html>

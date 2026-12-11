@@ -62,12 +62,12 @@
         <h2 id="fountain-title">Water fountain</h2>
       </div>
 
-      <nav class="fountain-jump" aria-label="Fountain tasks">
+      <nav class="task-jump" aria-label="Fountain tasks">
         <a href="#top-up">Top up the clean tank</a>
         <a href="#empty-tank">Clean the waste tank</a>
       </nav>
 
-      <div class="fountain-tasks">
+      <div class="task-grid">
         <article class="task" id="top-up">
           <h3>Top up the clean tank</h3>
           <p class="step-instruction">A full clean-water tank lasts about a week.</p>
@@ -184,15 +184,166 @@
       <p class="help">If it won’t refill, pull out the waste tank and slide it back in.</p>
     </section>
 
-    <section class="equipment litter" id="litter" aria-labelledby="litter-title">
-      <div class="section-heading"><h2 id="litter-title">Litter box</h2></div>
-      <p>Check the litter box and text us if it needs attention.</p>
+    <section class="equipment" id="litter" aria-labelledby="litter-title">
+      <div class="section-heading">
+        <img class="equipment-photo" src="assets/litter-box.jpg" alt="" width="44" height="44" loading="lazy">
+        <h2 id="litter-title">Litter box</h2>
+      </div>
+
+      <nav class="task-jump" aria-label="Litter box tasks">
+        <a href="#add-litter">Top up the litter</a>
+        <a href="#litter-waste">Empty the waste bin</a>
+        <a href="#litter-resume">False cat alert</a>
+      </nav>
+
+      <div class="task-grid">
+        <article class="task" id="add-litter">
+          <h3>Top up the litter</h3>
+          <p class="step-instruction">Top up the litter about every 3–5 days.</p>
+          <ol class="steps">
+            <li>
+              <p class="step-title">The spare litter is by the doorway.</p>
+              <figure class="step-media">
+                <img src="assets/litter-doorway.jpg" width="900" height="1200" alt="The cardboard box of spare litter on the floor beside the bathroom doorway" loading="lazy">
+              </figure>
+            </li>
+            <li>
+              <p class="step-title">Enter Maintenance Mode.</p>
+              <figure class="controls-photo">
+                <div class="litter-panel-photo">
+                  <img src="assets/litter-control-panel.jpg" width="1000" height="414" alt="The Menu button is above the OK button to the left of the display. The screen shows the Maintenance Mode icon." loading="lazy">
+                  <span class="litter-panel-mark litter-panel-menu" aria-hidden="true"><span>Menu</span></span>
+                  <span class="litter-panel-mark litter-panel-ok" aria-hidden="true"><span>OK</span></span>
+                </div>
+              </figure>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-enter-maintenance.jpg" aria-labelledby="litter-enter-maintenance-caption">
+                  <source src="assets/litter-enter-maintenance.mp4" type="video/mp4">
+                  <a href="assets/litter-enter-maintenance.mp4">Play video</a>
+                </video>
+                <figcaption id="litter-enter-maintenance-caption"><a class="play-clip" href="assets/litter-enter-maintenance.mp4" aria-label="Play video — Enter Maintenance Mode.">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Make sure the cats are out of the box. Press the Menu button a few times until <b class="litter-mode-inline"><img src="assets/litter-mode-icon.jpg" alt="" loading="lazy">Maintenance Mode</b> appears, then press <b>OK</b>. Wait for the drum to stop with its opening facing up.</p>
+            </li>
+            <li>
+              <p class="step-title">Top up the litter.</p>
+              <figure class="step-media">
+                <div class="litter-fill-photo">
+                  <img src="assets/litter-fill-level.jpg" width="1000" height="808" alt="The marker points to the litter in the photo as a guide for how much to add" loading="lazy">
+                  <span class="litter-fill-mark" aria-hidden="true"><span>About here</span></span>
+                </div>
+              </figure>
+              <p class="step-instruction">Aim for about the amount shown. A little more or less is fine. Filling to <b>MAX</b> is too much for this setup.</p>
+            </li>
+            <li>
+              <p class="step-title">Exit Maintenance Mode.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-exit-maintenance.jpg" aria-labelledby="litter-exit-maintenance-caption">
+                  <source src="assets/litter-exit-maintenance.mp4" type="video/mp4">
+                  <a href="assets/litter-exit-maintenance.mp4">Play video</a>
+                </video>
+                <figcaption id="litter-exit-maintenance-caption"><a class="play-clip" href="assets/litter-exit-maintenance.mp4" aria-label="Play video — Exit Maintenance Mode.">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Press <b>OK</b> once and wait for the drum to return to its normal position.</p>
+            </li>
+            <li>
+              <p class="step-title">Run litter leveling.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-level.jpg" aria-label="Double-press OK to level the litter">
+                  <source src="assets/litter-level.mp4" type="video/mp4">
+                  <a href="assets/litter-level.mp4">Play video</a>
+                </video>
+                <figcaption><a class="play-clip" href="assets/litter-level.mp4" aria-label="Play the litter leveling clip">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Once the drum is back in position and has stopped, quickly press <b>OK</b> twice.</p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="task" id="litter-waste">
+          <h3>Empty the waste bin</h3>
+          <p class="step-instruction">The waste bin usually fills in about a week. Change the bag when it’s full.</p>
+          <figure class="controls-photo">
+            <img src="assets/litter-spare-bags.jpg" width="900" height="1200" alt="A red arrow at the front of the shelf pointing to the roll of white waste bags" loading="lazy">
+            <figcaption>The red arrow points to the roll of spare waste bags on the shelf above the washing machine.</figcaption>
+          </figure>
+          <ol class="steps">
+            <li>
+              <p class="step-title">Open the flap and pull out the bin.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-open-bin.jpg" aria-labelledby="litter-open-bin-caption">
+                  <source src="assets/litter-open-bin.mp4" type="video/mp4">
+                  <a href="assets/litter-open-bin.mp4">Play video</a>
+                </video>
+                <figcaption id="litter-open-bin-caption"><a class="play-clip" href="assets/litter-open-bin.mp4" aria-label="Play video — Open the flap and pull out the bin.">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Slide the latch marked <b>OPEN</b> to the right. Press the catch inside, then pull the bin out.</p>
+            </li>
+            <li>
+              <p class="step-title">Remove the old bag.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-remove-bag.jpg" aria-labelledby="litter-remove-bag-caption">
+                  <source src="assets/litter-remove-bag.mp4" type="video/mp4">
+                  <a href="assets/litter-remove-bag.mp4">Play video</a>
+                </video>
+                <figcaption id="litter-remove-bag-caption"><a class="play-clip" href="assets/litter-remove-bag.mp4" aria-label="Play video — Remove the old bag.">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Lift off the red lid, gather the top of the bag, and lift it out.</p>
+            </li>
+            <li>
+              <p class="step-title">Fit a fresh bag.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-fit-bag.jpg" aria-labelledby="litter-fit-bag-caption">
+                  <source src="assets/litter-fit-bag.mp4" type="video/mp4">
+                  <a href="assets/litter-fit-bag.mp4">Play video</a>
+                </video>
+                <figcaption id="litter-fit-bag-caption"><a class="play-clip" href="assets/litter-fit-bag.mp4" aria-label="Play the bag fitting clip">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Lay the new bag flat and fold its edge over the rim. Keep the yellow area at the back of the bin exposed.</p>
+            </li>
+            <li>
+              <p class="step-title">Secure the red lid.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-secure-frame.jpg" aria-label="Secure the red lid on the waste bin">
+                  <source src="assets/litter-secure-frame.mp4" type="video/mp4">
+                  <a href="assets/litter-secure-frame.mp4">Play video</a>
+                </video>
+                <figcaption><a class="play-clip" href="assets/litter-secure-frame.mp4" aria-label="Play the red lid clip">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Keep the drawstring clear of the clips. Line up the red lid and press it down to secure the bag.</p>
+            </li>
+            <li>
+              <p class="step-title">Put the bin back.</p>
+              <figure class="step-media">
+                <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-close-bin.jpg" aria-labelledby="litter-close-bin-caption">
+                  <source src="assets/litter-close-bin.mp4" type="video/mp4">
+                  <a href="assets/litter-close-bin.mp4">Play video</a>
+                </video>
+                <figcaption id="litter-close-bin-caption"><a class="play-clip" href="assets/litter-close-bin.mp4" aria-label="Play video — Put the bin back.">Play video</a></figcaption>
+              </figure>
+              <p class="step-instruction">Slide the bin in and close the flap.</p>
+            </li>
+          </ol>
+        </article>
+      </div>
+
+      <article class="task litter-resume" id="litter-resume">
+        <h3>If a false cat alert pauses the cycle midway</h3>
+        <p class="step-instruction">Check that there are no cats inside or near the litter box. Once the area is clear, quickly press <b>OK</b> twice to resume.</p>
+        <figure class="step-media">
+          <video width="576" height="1024" controls playsinline preload="none" poster="assets/litter-resume-cycle.jpg" aria-label="Double-press OK to resume after checking that no cats are nearby">
+            <source src="assets/litter-resume-cycle.mp4" type="video/mp4">
+            <a href="assets/litter-resume-cycle.mp4">Play video</a>
+          </video>
+          <figcaption><a class="play-clip" href="assets/litter-resume-cycle.mp4" aria-label="Play the resume cycle clip">Play video</a></figcaption>
+        </figure>
+      </article>
     </section>
   </main>
 
   <footer class="shell site-footer">
     <a href="#top">Back to top ↑</a>
-    <div><a href="https://manualzz.com/doc/91176799/petkit-eversweet-ultra-owner-s-manual">Fountain manual</a><a href="https://instructions.petkit.com/App%20Manual/D4sh-2/D4SH-2_User%20Manual_EN_V1.0_20251024_%20.pdf">Feeder manual</a></div>
+    <div><a href="https://manualzz.com/doc/91176799/petkit-eversweet-ultra-owner-s-manual">Fountain manual</a><a href="https://instructions.petkit.com/App%20Manual/D4sh-2/D4SH-2_User%20Manual_EN_V1.0_20251024_%20.pdf">Feeder manual</a><a href="https://instructions.petkit.com/App%20Manual/T5-2/20260202/T5-2_UserManual_EN_V1.1_20260202.pdf">Litter box manual</a></div>
   </footer>
 </body>
 </html>
