@@ -159,6 +159,8 @@ figcaption { margin-top: .4rem; color: var(--muted); font-size: .86rem; line-hei
   transform: translateX(-50%);
 }
 .help { margin-top: .65rem; padding: .45rem .65rem; border-left: .2rem solid #917759; border-radius: .15rem .4rem .4rem .15rem; background: var(--soft-amber); font-size: .92rem; }
+.visit-notes { margin-bottom: 0; padding-inline-start: 1.65rem; }
+.visit-notes li + li { margin-top: .35rem; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1rem; margin-block: 1.25rem 1.5rem; font-size: .85rem; }
 .site-footer div { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
 
